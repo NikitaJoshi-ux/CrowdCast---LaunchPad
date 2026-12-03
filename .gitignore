@@ -1,3 +1,39 @@
-crowdcast_data.csv
+
+#Python virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+#Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+#Jupyter notebook checkpoints
 .ipynb_checkpoints/
+
+#Mac system files
 .DS_Store
+
+#Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+#VS Code settings
+.vscode/
+
+#Generated logs
+*.log
+
+#Generated data analysis
+data/data_analysis.png
+
+#Historical dataset
+data/*.csv
+
+#Trained machine learning models
+models/*.pkl
+models/*.joblib
+

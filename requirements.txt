@@ -1,0 +1,10 @@
+flask
+selenium
+beautifulsoup4
+requests
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+ipykernel
